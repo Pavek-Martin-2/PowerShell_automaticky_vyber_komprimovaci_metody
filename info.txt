@@ -1,0 +1,2 @@
+tohle je spíše zatím takové "feature", dozvědel jsem se že ve Windows 10 od build 1803 je přímo od Microsoftu intergovan příkaz "tar", tak jsem to chtěl troch prozkoumat co se stíma dá dělat, skrit kouka po existenci archivačních utili a padle toho co zjistí vybere sám příslušnou metodu, upřednosnovaný je přitom právě build-in "tar", provadi test vytvořeného archivu a pohral jsem sii při tom i z navratovejma kodama v prostředí PowerShellu 
+
